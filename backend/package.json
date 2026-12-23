@@ -15,15 +15,15 @@
   },
   "dependencies": {
     "json-server": "^1.0.0-beta.15",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0"
   },
   "packageManager": "pnpm@11.20.0"
 }
